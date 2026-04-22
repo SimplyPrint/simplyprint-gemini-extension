@@ -21,17 +21,20 @@ Gemini picks the right SimplyPrint tool, asks for confirmation on destructive ac
 gemini extensions install SimplyPrint/simplyprint-gemini-extension
 ```
 
-Then launch `gemini` and ask anything about your printers. The first time Gemini needs to call a SimplyPrint tool, it opens a browser for OAuth - log in to your SimplyPrint account and approve the scopes you want Gemini to have. Tokens are cached locally; you only authorize once.
+Then launch `gemini` and ask anything about your printers. The first time Gemini needs to call a SimplyPrint tool, a browser window opens so you can sign in to your SimplyPrint account - the same kind of "Sign in with ..." flow you've used on other sites. Approve what you want Gemini to have access to and you're done; you only sign in once.
 
-## What scopes Gemini will ask for
+## What Gemini will ask for access to
 
-- `printers.read`, `printers.write`, `printers.actions` - read printer state, update settings, control prints
-- `queue.read`, `queue.write` - view and modify the print queue
-- `files.read` - list your uploaded files
-- `filament.read`, `filament.write` - manage filament spools
-- `prints.read` - view print history and statistics
+You can approve any combination; the extension works with whatever you allow.
 
-You can grant a subset; the extension still works with whatever scopes you approve. Revoke any time from **Account settings > Connected apps** in SimplyPrint.
+- View your printers (status, temperatures, current print)
+- Control your printers (pause, resume, cancel, send G-code)
+- View and manage your print queue
+- View your uploaded files
+- View and manage filament spools
+- View your print history and statistics
+
+Revoke access at any time from **Account settings > Connected apps** in SimplyPrint.
 
 ## Requirements
 
@@ -51,7 +54,7 @@ The same SimplyPrint MCP server also works with:
 - **ChatGPT** - custom connector in the ChatGPT app (official SimplyPrint app coming soon)
 - **Cursor, Windsurf, Zed, etc.** - any client that supports remote HTTP MCP servers
 
-If you want SimplyPrint working in another AI tool, just point its MCP client at `https://simplyprint.io/api/mcp` and authenticate with OAuth.
+If you want SimplyPrint working in another AI tool, just point its MCP client at `https://simplyprint.io/api/mcp` and sign in when it prompts.
 
 ## Support
 

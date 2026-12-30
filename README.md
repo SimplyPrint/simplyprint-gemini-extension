@@ -43,7 +43,7 @@ Revoke access at any time from **Account settings > Connected apps** in SimplyPr
 
 ## Privacy
 
-The extension makes outbound HTTPS calls to `simplyprint.io/api/mcp` only. No data is sent anywhere else. See the [SimplyPrint privacy policy](https://simplyprint.io/privacy) for details on what SimplyPrint stores.
+The extension makes outbound HTTPS calls to `simplyprint.io/api/mcp` only. No data is sent anywhere else. See the [SimplyPrint privacy policy](https://simplyprint.io/legal/privacy) for details on what SimplyPrint stores.
 
 ## Other AI platforms
 
